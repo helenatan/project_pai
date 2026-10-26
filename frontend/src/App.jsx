@@ -7,7 +7,7 @@ import VolumeChart from './components/VolumeChart'
 import SkillsPanel from './components/SkillsPanel'
 import CompaniesPanel from './components/CompaniesPanel'
 import RampNotice from './components/RampNotice'
-import Footer from './components/Footer'
+import Methodology from './components/Methodology'
 
 const COLUMNS = [
   'snapshot_date',
@@ -133,7 +133,7 @@ export default function App() {
         <VolumeChart snapshots={snapshots} theme={theme} />
         <CompaniesPanel snapshot={today} />
         <SkillsPanel snapshot={today} />
-        <Footer snapshot={today} />
+        <Methodology />
       </div>
     </>
   )

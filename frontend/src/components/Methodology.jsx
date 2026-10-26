@@ -1,15 +1,8 @@
-function fmtDate(d) {
-  if (!d) return ''
-  return new Date(d + 'T00:00:00').toLocaleDateString('en-US', {
-    month: 'long', day: 'numeric', year: 'numeric',
-  })
-}
-
-export default function Footer({ snapshot }) {
-  const date = fmtDate(snapshot?.snapshot_date)
-
+// Methodology and limits: a section of the page, not its footer. The
+// helenatan.ai frame (site-bar.js) closes the page with the site footer.
+export default function Methodology() {
   return (
-    <footer className="site-footer" id="methodology">
+    <section className="site-footer" id="methodology" aria-label="Methodology and limits">
       <div className="footer-label">Methodology<br />&amp; Limits</div>
       <div className="footer-body">
         <p>
@@ -74,18 +67,7 @@ export default function Footer({ snapshot }) {
           international roles. Day-over-day comparisons can be noisy; rolling averages and
           trend deltas are suppressed until at least two weeks of history has accumulated.
         </p>
-
-        <div className="footer-cite-block">
-          <strong>How AI Is Reshaping PM Hiring</strong>
-          {date && <> · {date}</>}
-          <br />
-          Built by{' '}
-          <a href="https://helenatan.ai/">
-            Helena Tan
-          </a>{' '}
-          · Updated every morning, Pacific time
-        </div>
       </div>
-    </footer>
+    </section>
   )
 }
