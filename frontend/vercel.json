@@ -3,9 +3,12 @@
   "framework": null,
   "buildCommand": "npm run vercel-build",
   "outputDirectory": "out",
+  "redirects": [
+    { "source": "/", "destination": "https://helenatan.ai/projects/hiring-index", "permanent": true },
+    { "source": "/index.html", "destination": "https://helenatan.ai/projects/hiring-index", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/projects/hiring-index", "destination": "/projects/hiring-index/index.html" },
-    { "source": "/projects/hiring-index/:path*", "destination": "/projects/hiring-index/index.html" },
-    { "source": "/", "destination": "/projects/hiring-index/index.html" }
+    { "source": "/projects/hiring-index/:path*", "destination": "/projects/hiring-index/index.html" }
   ]
 }
