@@ -2,6 +2,7 @@
   "name": "pm-adaptation-index",
   "version": "1.0.0",
   "private": true,
+  "homepage": "/projects/hiring-index",
   "dependencies": {
     "@supabase/supabase-js": "^2.45.0",
     "react": "^18.3.1",
@@ -12,6 +13,7 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "vercel-build": "react-scripts build && rm -rf out && mkdir -p out/projects && cp -R build out/projects/hiring-index",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

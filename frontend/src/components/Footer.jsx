@@ -80,7 +80,7 @@ export default function Footer({ snapshot }) {
           {date && <> · {date}</>}
           <br />
           Built by{' '}
-          <a href="https://www.linkedin.com/in/helenatan/" target="_blank" rel="noopener noreferrer">
+          <a href="https://helenatan.ai/">
             Helena Tan
           </a>{' '}
           · Updated every morning, Pacific time
